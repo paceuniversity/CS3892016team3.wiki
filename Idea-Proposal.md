@@ -1,5 +1,3 @@
-#Idea Proposal
-
 ### What is the name of the app you want to develop?
 
 
