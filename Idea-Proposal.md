@@ -30,22 +30,22 @@ This app has the unique aspect of helping bring people together over national id
 
 ###What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget?
 
-_Product Owner fail to support project:_ Without the participation of the product owner, it will be harder to make an app that Brazilian people will like.
+* **Product Owner fail to support project:** Without the participation of the product owner, it will be harder to make an app that Brazilian people will like.
 
-_Project Team don’t understand the requirements:_ The team need to understand the purpose of the app.
+* **Project Team don’t understand the requirements:** The team need to understand the purpose of the app.
 
-_Poor understanding of the Android development:_ If the team don’t have enough knowledge of Android development, the training of the team will cause a delay on the project.
+* **Poor understanding of the Android development:** If the team don’t have enough knowledge of Android development, the training of the team will cause a delay on the project.
 
-_Low team motivation:_ This can cause a delay on the project.
+* **Low team motivation:** This can cause a delay on the project.
 
 ###What similar apps exist on the market?
 
-* _Yelp:_ A crowd-sourced app for reviews about local businesses. [Play Store](https://play.google.com/store/apps/details?id=com.yelp.android&hl=en)
+* **Yelp:** A crowd-sourced app for reviews about local businesses. [Play Store](https://play.google.com/store/apps/details?id=com.yelp.android&hl=en)
 
-* _GuiaMais Turismo:_ A Brazilian tourism guide app. [Play Store](https://play.google.com/store/apps/details?id=br.com.guiamais.turismo&hl=en)
+* **GuiaMais Turismo:** A Brazilian tourism guide app. [Play Store](https://play.google.com/store/apps/details?id=br.com.guiamais.turismo&hl=en)
 
-* _MYHERO:_ A new mobile app for you to stay connected to your local community. [Play Store](https://play.google.com/store/apps/details?id=com.dinomediaasia.myhero&hl=en)
+* **MYHERO:** A new mobile app for you to stay connected to your local community. [Play Store](https://play.google.com/store/apps/details?id=com.dinomediaasia.myhero&hl=en)
 
-* _Meetup:_ a mobile app that helps you meet groups of people that share your interests in real life. [Play Store](https://play.google.com/store/apps/details?id=com.meetup&hl=en)
+* **Meetup:** a mobile app that helps you meet groups of people that share your interests in real life. [Play Store](https://play.google.com/store/apps/details?id=com.meetup&hl=en)
 
-* _Foursquare:_ Find the best places to eat, drink, shop, or visit — in any city in the world. Access over 60 million short reviews from local experts. [Play Store](https://play.google.com/store/apps/details?id=com.joelapenna.foursquared&hl=en)
+* **Foursquare:** Find the best places to eat, drink, shop, or visit — in any city in the world. Access over 60 million short reviews from local experts. [Play Store](https://play.google.com/store/apps/details?id=com.joelapenna.foursquared&hl=en)
