@@ -13,7 +13,7 @@ An app for Brazilian people living outside of Brazil. With this app, it will be 
 ## Calendar
 [Link to the calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 ## Product Backlog
-Link to the issues labelled by ‘Product Backlog’
+[Link](https://docs.google.com/spreadsheets/d/1S3rOUkLb4H96bmA6Plmf_0H8t5V0CZBmRxOWgt76siI/edit?usp=sharing)
 ## Architecture & Design
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 ## Content
