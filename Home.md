@@ -24,19 +24,11 @@ Links to all the architecture and design artifacts. Initial design and iteration
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
-## Sprint 1 / 2 / 3
-Sprint Planning / Goal
-Scrums
-Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-Demo & Retrospectives (the demo has a video)
-Code
-Link to the code. Be sure that all team members contribute to the code.
-Testing
-Link to bug reports organized by sprint
-Testing report
-Auditing
-Red/orange/green status
-Auditing report
+## Sprints
+[Sprint 1](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-1)
+[Sprint 2](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-2)
+[Sprint 3](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-3)
+
 ## Process description
 Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
