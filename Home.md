@@ -1,9 +1,9 @@
 # App name
 ## Team 
 (Picture)
-* [**Arfhan Ahmad:**](https://github.com/arfhan786) (Role) - renatoandradej@gmail.com
+* [**Arfhan Ahmad:**](https://github.com/arfhan786) (Role) - aa53082n@pace.edu
 * [**Chris Ortega:**](https://github.com/OrtegaChris) (Role) - ortega_chris@outlook.com
-* [**Renato Andrade:**](https://github.com/zerenato) (Role) - aa53082n@pace.edu
+* [**Renato Andrade:**](https://github.com/zerenato) (Role) - renatoandradej@gmail.com
 
 ## Short description of the app
 An app for Brazilian people living outside of Brazil. With this app, it will be possible to look for Brazilian places nearby.
