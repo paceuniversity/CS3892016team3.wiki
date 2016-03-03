@@ -13,7 +13,7 @@ An app for Brazilian people living outside of Brazil. With this app, it will be 
 Here is a link to our [viewpoints](https://drive.google.com/file/d/0B_ZEGahNuw4hMnRaUGFMczNKVlk/view?usp=sharing)
 
 ## Idea Proposal
-[Link](https://github.com/paceuniversity/CS3892016team3/wiki/Idea-Proposal)
+Here is a link to our [proposal](https://github.com/paceuniversity/CS3892016team3/wiki/Idea-Proposal)
 ## Calendar
 [Link to the calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 ## Product Backlog
