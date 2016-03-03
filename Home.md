@@ -8,6 +8,10 @@
 ## Short description of the app
 An app for Brazilian people living outside of Brazil. With this app, it will be possible to look for Brazilian places nearby.
 
+### VORD
+
+Here is a link to our viewpoints [Link](https://drive.google.com/file/d/0B_ZEGahNuw4hMnRaUGFMczNKVlk/view?usp=sharing)
+
 ## Idea Proposal
 [Link](https://github.com/paceuniversity/CS3892016team3/wiki/Idea-Proposal)
 ## Calendar
