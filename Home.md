@@ -25,9 +25,12 @@ Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
 ## Sprints
-[Sprint 1](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-1)
-[Sprint 2](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-2)
-[Sprint 3](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-3)
+* [Sprint 1](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-1)
+
+* [Sprint 2](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-2)
+
+* [Sprint 3](https://github.com/paceuniversity/CS3892016team3/wiki/Sprint-3)
+
 
 ## Process description
 Reflection on the process used during the project (to be done at the end of the semester)
