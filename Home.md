@@ -1,12 +1,13 @@
-# App name
+# Tamo junto
 ## Team 
 (Picture)
 * [**Arfhan Ahmad:**](https://github.com/arfhan786) (Role) - aa53082n@pace.edu
 * [**Chris Ortega:**](https://github.com/OrtegaChris) (Role) - ortega_chris@outlook.com
-* [**Renato Andrade:**](https://github.com/zerenato) (Role) - renatoandradej@gmail.com
+* [**Renato Andrade:**](https://github.com/zerenato) (Product Owner) - renatoandradej@gmail.com
 
 ## Short description of the app
-An app for Brazilian people living outside of Brazil. With this app, it will be possible to look for Brazilian places nearby.
+"Tamo junto" is a contracted form of "Estamos juntos", that means "We're all in this together". It's a slang in Brazilian Portuguese to mean that someone is supporting you on something or as a response to a request or even to a "thanks".
+Tamo junto is an app for Brazilian people living outside of Brazil. With this app, it will be possible to look for Brazilian places nearby and get to know other Brazilians.
 
 ### VORD
 
