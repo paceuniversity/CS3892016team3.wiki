@@ -21,6 +21,9 @@ Here is a link to our [proposal](https://github.com/paceuniversity/CS3892016team
 [Link](https://docs.google.com/spreadsheets/d/1S3rOUkLb4H96bmA6Plmf_0H8t5V0CZBmRxOWgt76siI/edit?usp=sharing)
 ## Architecture & Design
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+###Initial Design Proposals 
+![Design Feedback](https://drive.google.com/file/d/0B-d0_luBO1RsLWVfdUU4QWNnYW8/view?usp=sharing)
 ## Content
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
