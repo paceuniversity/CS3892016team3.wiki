@@ -23,7 +23,8 @@ Here is a link to our [proposal](https://github.com/paceuniversity/CS3892016team
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ###Initial Design Proposals 
-[Design Feedback](https://drive.google.com/file/d/0B-d0_luBO1RsLWVfdUU4QWNnYW8/view?usp=sharing)
+[Initial Design Drawing](https://drive.google.com/file/d/0B-d0_luBO1RsUGtBX0ZZbUprR28/view?usp=sharing)
+[User Story Based Design Feedback](https://drive.google.com/file/d/0B-d0_luBO1RsLWVfdUU4QWNnYW8/view?usp=sharing)
 ## Content
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
