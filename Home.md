@@ -24,6 +24,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 
 ###Initial Design Proposals 
 [Initial Design Drawing](https://drive.google.com/file/d/0B-d0_luBO1RsUGtBX0ZZbUprR28/view?usp=sharing)
+
 [User Story Based Design Feedback](https://drive.google.com/file/d/0B-d0_luBO1RsLWVfdUU4QWNnYW8/view?usp=sharing)
 ## Content
 Link to the content (questionnaire, pictures, links etc…)
