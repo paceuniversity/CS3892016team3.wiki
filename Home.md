@@ -1,9 +1,11 @@
 # Tamo junto
 ## Team 
-(Picture)
-* [**Renato Andrade:**](https://github.com/zerenato) (Product Owner) - renatoandradej@gmail.com ![](https://files.slack.com/files-tmb/T0NGJM12P-F0T5PLAS0-79aed6c307/lalalala_720.jpg)
-* [**Chris Ortega:**](https://github.com/OrtegaChris) (Role) - ortega_chris@outlook.com ![chris](http://imgur.com/tBvmh4f)
-* [**Arfhan Ahmad:**](https://github.com/arfhan786) (Role) - aa53082n@pace.edu
+![Banner](https://github.com/OrtegaChris/GitTutorial/blob/master/githubbanner.png)
+
+(Left to Right: Renato, Chris, and Arfhan)
+* [**Renato Andrade:**](https://github.com/zerenato) (Product Owner) - renatoandradej@gmail.com
+* [**Chris Ortega:**](https://github.com/OrtegaChris) (Role) - ortega_chris@outlook.com 
+* [**Arfhan Ahmad:**](https://github.com/arfhan786) (Role) - aa53082n@pace.edu 
 
 
 
