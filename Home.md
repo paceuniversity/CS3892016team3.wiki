@@ -1,9 +1,11 @@
 # Tamo junto
 ## Team 
 (Picture)
+* [**Renato Andrade:**](https://github.com/zerenato) (Product Owner) - renatoandradej@gmail.com ![](https://files.slack.com/files-tmb/T0NGJM12P-F0T5PLAS0-79aed6c307/lalalala_720.jpg)
+* [**Chris Ortega:**](https://github.com/OrtegaChris) (Role) - ortega_chris@outlook.com ![chris](http://imgur.com/tBvmh4f)
 * [**Arfhan Ahmad:**](https://github.com/arfhan786) (Role) - aa53082n@pace.edu
-* [**Chris Ortega:**](https://github.com/OrtegaChris) (Role) - ortega_chris@outlook.com
-* [**Renato Andrade:**](https://github.com/zerenato) (Product Owner) - renatoandradej@gmail.com
+
+
 
 ## Short description of the app
 "Tamo junto" is a contracted form of "Estamos juntos", that means "We're all in this together". It's a slang in Brazilian Portuguese to mean that someone is supporting you on something or as a response to a request or even to a "thanks".
