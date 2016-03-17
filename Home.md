@@ -31,7 +31,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 
 [User Story Based Design Feedback](https://drive.google.com/file/d/0B-d0_luBO1RsLWVfdUU4QWNnYW8/view?usp=sharing)
 
-[Sketch](https://chrisortega.proto.io/share/?id=4645521f-c7a5-4e13-beb0-9b8ec0031327&v=1)
+[Proto.io Wireframe](https://chrisortega.proto.io/share/?id=4645521f-c7a5-4e13-beb0-9b8ec0031327&v=1)
 ## Content
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
