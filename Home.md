@@ -13,16 +13,14 @@
 "Tamo junto" is a contracted form of "Estamos juntos", that means "We're all in this together". It's a slang in Brazilian Portuguese to mean that someone is supporting you on something or as a response to a request or even to a "thanks".
 Tamo junto is an app for Brazilian people living outside of Brazil. With this app, it will be possible to look for Brazilian places nearby and get to know other Brazilians.
 
-### VORD
-
-Here is a link to our [viewpoints](https://drive.google.com/file/d/0B_ZEGahNuw4hMnRaUGFMczNKVlk/view?usp=sharing)
-
 ## Idea Proposal
 Here is a link to our [proposal](https://github.com/paceuniversity/CS3892016team3/wiki/Idea-Proposal)
 ## Calendar
 [Link to the calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 ## Product Backlog
-[Link](https://docs.google.com/spreadsheets/d/1S3rOUkLb4H96bmA6Plmf_0H8t5V0CZBmRxOWgt76siI/edit?usp=sharing)
+[Link to Product Backlog](https://docs.google.com/spreadsheets/d/1S3rOUkLb4H96bmA6Plmf_0H8t5V0CZBmRxOWgt76siI/edit?usp=sharing)
+
+Preliminary work: [VORD](https://drive.google.com/file/d/0B_ZEGahNuw4hMnRaUGFMczNKVlk/view?usp=sharing)
 ## Architecture & Design
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
