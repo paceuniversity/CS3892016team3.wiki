@@ -45,7 +45,9 @@ We need to have access to all the content in one click!
 ## Process description
 Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
-Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+* **[Slack](https://slack.com/)**: A real-time messaging for working teams.
+* **Face-to-face meetings**: During and after classes.
+
 ## Tools
 List of tools for the project organized by Project Management, Technical and Communications tools
 List all the tools
