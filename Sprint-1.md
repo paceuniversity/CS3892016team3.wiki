@@ -42,6 +42,7 @@
 
 ##Demo & Retrospectives (the demo has a video)
 [Demo (video)](https://www.youtube.com/watch?v=i8geMNF9lIM)
+
 [APK](https://drive.google.com/open?id=0B664OvlH3tLja0Q4dGk5YW1jOGM)
 
 ##Code
