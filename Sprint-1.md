@@ -41,6 +41,13 @@
 * Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted.
 
 ##Demo & Retrospectives (the demo has a video)
+* Total Number of User Stories Planned: 5
+* Total Number of User Stories Implemented: 4
+
+* Total Time: 48 Hours
+
+* Total Time Taken: 52 Hours
+
 [Demo (video)](https://www.youtube.com/watch?v=i8geMNF9lIM)
 
 [APK](https://drive.google.com/open?id=0B664OvlH3tLja0Q4dGk5YW1jOGM)
