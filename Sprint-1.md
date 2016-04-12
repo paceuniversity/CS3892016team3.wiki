@@ -38,7 +38,58 @@
   * Be able to remove a page from saved pages - 4h
 
 ##Scrums
-* Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted.
+###Scrum Questions
+1. **What did I accomplish since the last Scrum?**
+2. **What will I do until the next Scrum?**
+3. **What obstacles are impeding my progress?**
+
+
+###Scrum 3 (4/4)
+
+**Renato:**
+
+1. I did all the screens about Business (create, list, update and delete).
+2. I will implement the database part and the code to manipulate the information about Business.
+3. It is a bit hard to organize the code on GitHub. Maybe we need to find a better way where we can work together.
+
+**Arfhan:**
+
+1. I learnt how to create layouts 
+2. Until next scrum i will create
+  * a layout to cancel an event,
+  * will create a confirmation dialogue for my app
+  * be able to remove a page from from saved pages
+3. Some of the user stories will be hard to implement given my novice Java programming skills, but will work hard to get user stories done.
+
+
+###Scrum 2 (3/30)
+
+**Renato:**
+
+1. I studied about how to do CRUD operations on Android.
+2. I will make the layout screens to create, update and delete.
+3. I was unable to make a greater progress because I was more focused in learning.
+
+**Arfhan:**
+
+1. I revised the wiki.
+2. Until next scrum i will keep practicing how to create android layouts for different screen sizes.
+3. Learning Android studio is going to be an obstacle that I face because it is an IDE and seems a bit complicated.
+
+###Scrum 1 (3/28)
+
+**Renato:**
+
+1. This is the first Scrum.
+2. I will study about basic Android development and UI/UX principles.
+3. None so far.
+
+**Arfhan:**
+
+1. We just had an introduction about scrum in class. I am looking forward to using scrum to complete this project. 
+2. I have already done some work on android so i will just brush up my android skills.
+3. GItHub is a bit confusing to me, so contributing code will be difficult. 
+
 
 ##Demo & Retrospectives (the demo has a video)
 * Total Number of User Stories Planned: 5
