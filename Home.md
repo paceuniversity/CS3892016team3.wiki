@@ -22,7 +22,7 @@ Here is a link to our [proposal](https://github.com/paceuniversity/CS3892016team
 
 Preliminary work: [VORD](https://drive.google.com/file/d/0B_ZEGahNuw4hMnRaUGFMczNKVlk/view?usp=sharing)
 ## Architecture & Design
-Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+[Architecture](https://drive.google.com/file/d/0B664OvlH3tLjcWE0TkZxZmhFQ0E/view?usp=sharing)
 
 ###Initial Design Proposals 
 [Initial Design Drawing](https://drive.google.com/file/d/0B-d0_luBO1RsUGtBX0ZZbUprR28/view?usp=sharing) [(Page 2)](https://drive.google.com/file/d/0B-d0_luBO1RsX2xYLVN6aWlvUEU/view?usp=sharing)
