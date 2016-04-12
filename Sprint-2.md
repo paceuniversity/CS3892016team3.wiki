@@ -33,7 +33,19 @@
 
 
 ##Scrums
-* Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted.
+###Scrum Questions
+1. **What did I accomplish since the last Scrum?**
+2. **What will I do until the next Scrum?**
+3. **What obstacles are impeding my progress?**
+
+
+###Scrum 1 (4/11)
+
+**Renato:**
+
+1. I read about FireBase.
+2. I will study a bit more about database implementation.
+3. None so far
 
 ##Demo & Retrospectives (the demo has a video)
 
