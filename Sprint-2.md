@@ -38,6 +38,14 @@
 2. **What will I do until the next Scrum?**
 3. **What obstacles are impeding my progress?**
 
+###Scrum 2 (4/13)
+
+**Renato:**
+
+1. I did a little research about cloud databases.
+2. I will implement the tasks about search and details.
+3. None so far
+
 
 ###Scrum 1 (4/11)
 
@@ -46,6 +54,7 @@
 1. I read about FireBase.
 2. I will study a bit more about database implementation.
 3. None so far
+
 
 ##Demo & Retrospectives (the demo has a video)
 
