@@ -47,9 +47,12 @@ Reflection on the process used during the project (to be done at the end of the 
 ## Communications
 * **[Slack](https://slack.com/)**: A real-time messaging for working teams.
 * **Face-to-face meetings**: During and after classes.
+* **E-mail**
 
 ## Tools
 * **[Android Studio](http://developer.android.com/sdk/index.html)**: The Official IDE for Android application development.
 * **[Google Docs](https://www.google.com/docs/about/)**: A tool to create and edit web-based documents, spreadsheets, and presentations.
 * **[Proto.io](https://proto.io/)**: Website to create prototypes
 * **[Google Calendar](https://www.google.com/calendar)**: Online Calendar
+* **[Waffle.io](https://waffle.io/)**: GitHub-powered work tracking for teams and open source.GitHub-powered work tracking for teams and open source.
+* **[SourceTree](https://www.sourcetreeapp.com/)**: A free Mercurial and Git Client for Windows and Mac that provides a graphical interface for your Hg and Git repositories.
