@@ -63,13 +63,10 @@
 
 **Chris:**
 
-1. So far I have done some research into use of using Google APIs in our project. I suggest that we abandon the use of APIs for now. The time spent experimenting and learning how to integrate the APIs into our project may prevent us from developing actual useful feature to our projects. 
+1.	Since the last scrum I have started and nearly completed work on the navigation drawer layout and completed part of the home screen layout.
+2.	I will continue working on the navigation drawer. This is tricky because it involves calling a fragmented activity that will be animated to slide out on the screen. I will also continue on the activities the home screen components do. 
+3.	My inexperience with continues to impede my progress. For example utilizing ListView on the home screen lead to some problems because I had difficulty understanding the concepts behind it. I eventually was able to figure it out and get the ListView to display as desired. 
 
-
-2. Today I will research and learn how to implement a navigation drawer in the layout of the app. I will also spend time planning how to implement the home screen layout and their associated methods. 
-
-
-3. Some obstacles impeding my progress are my unfamiliarity with Android development. My limited experience leads to me taking more time reading documentation examples. 
 
 
 ###Scrum 2 (3/30)
@@ -86,6 +83,13 @@
 2. Until next scrum i will keep practicing how to create android layouts for different screen sizes.
 3. Learning Android studio is going to be an obstacle that I face because it is an IDE and seems a bit complicated.
 
+**Chris:**
+
+1.	I have learned and attempted to produce and Navigation drawer for the project. I have also worked on the layout of the main screen of the app.
+2.	Until next scrum I would be working to build upon the design and implementation of the home screen and the navigation drawer.
+3.	My inexperience with Android leads me to spend less time actually developing. I spend more time figuring out how to accomplish what I need through tutorials. 
+
+
 ###Scrum 1 (3/28)
 
 **Renato:**
@@ -100,6 +104,15 @@
 2. I have already done some work on android so i will just brush up my android skills.
 3. GItHub is a bit confusing to me, so contributing code will be difficult. 
 
+**Chris:**
+
+1. So far I have done some research into use of using Google APIs in our project. I suggest that we abandon the use of APIs for now. The time spent experimenting and learning how to integrate the APIs into our project may prevent us from developing actual useful feature to our projects. 
+
+
+2. Today I will research and learn how to implement a navigation drawer in the layout of the app. I will also spend time planning how to implement the home screen layout and their associated methods. 
+
+
+3. Some obstacles impeding my progress are my unfamiliarity with Android development. My limited experience leads to me taking more time reading documentation examples. 
 
 ##Demo & Retrospectives (the demo has a video)
 * Total Number of User Stories Planned: 5
