@@ -55,6 +55,11 @@
 2. I will study a bit more about database implementation.
 3. None so far
 
+**Arfhan:**
+
+1. I have started working on the icon design.
+2. Until Next Scrum I will lear SQL and Database so i can contribute to the App.
+3. None so far.
 
 ##Demo & Retrospectives (the demo has a video)
 
