@@ -62,6 +62,7 @@
 3. Some of the user stories will be hard to implement given my novice Java programming skills, but will work hard to get user stories done.
 
 **Chris:**
+
 1. So far I have done some research into use of using Google APIs in our project. I suggest that we abandon the use of APIs for now. The time spent experimenting and learning how to integrate the APIs into our project may prevent us from developing actual useful feature to our projects. 
 
 
