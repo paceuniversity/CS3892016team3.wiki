@@ -46,6 +46,12 @@
 2. I will implement the tasks about search and details.
 3. None so far
 
+**Chris:**
+
+1.	I have not accomplish much since the last scrum. I have however completed some extra reading from an Android development book to assist in the project.
+2.	I will start to complete my current assigned tasked.
+3.	The obstacles that are impeding my progress are not have enough time to devote fully to development of the project. Outside factors have lower the focus I have on the project but with other course exams over for now I will try to overcome this.
+
 
 ###Scrum 1 (4/11)
 
@@ -60,6 +66,14 @@
 1. I have started working on the icon design.
 2. Until Next Scrum I will lear SQL and Database so i can contribute to the App.
 3. None so far.
+
+
+**Chris:**
+
+1.	Since the last scrum I have done slight research into how the project will utilize a database. I am interested in utilizing Firebase as the DB for the project. 
+2.	I will continue my reading on Firebase, and also work on the other tasks I am assigned to. 
+3.	The current obstacles are lower focus on the project because other course work currently requires my attention. I should be at normal attention and focus between now and the next scrum.
+
 
 ##Demo & Retrospectives (the demo has a video)
 
