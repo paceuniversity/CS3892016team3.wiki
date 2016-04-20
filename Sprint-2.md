@@ -76,7 +76,7 @@
 
 
 ##Demo & Retrospectives (the demo has a video)
-
+[Demo (video)](https://www.youtube.com/watch?v=yS52B3-ujgM&feature=youtu.be)
 ##Code
 * Link to the code. Be sure that all team members contribute to the code.
 
