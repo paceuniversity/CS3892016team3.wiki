@@ -96,3 +96,7 @@
 ##Auditing
 * Red/orange/green status
 * Auditing report
+
+**Burndown Chart**
+
+![Sprint 2 Burndown chart](https://github.com/OrtegaChris/GitTutorial/blob/master/sprint%202%20burndown%20chart.PNG?raw=true)
