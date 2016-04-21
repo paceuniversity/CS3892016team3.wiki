@@ -38,6 +38,15 @@
 2. **What will I do until the next Scrum?**
 3. **What obstacles are impeding my progress?**
 
+###Scrum 3 (4/18)
+
+**Chris:**
+
+1. Since last scrum I have started work on implementing part of the search feature for the project.
+1. I will continue work on this search feature. 
+1. The obstacles that impede my progress are having trouble using SQL to display the expected search results.
+
+
 ###Scrum 2 (4/13)
 
 **Renato:**
