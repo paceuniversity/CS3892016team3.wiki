@@ -43,11 +43,18 @@
 **Chris:**
 
 1. Since last scrum I have started work on implementing part of the search feature for the project.
-1. I will continue work on this search feature. 
-1. The obstacles that impede my progress are having trouble using SQL to display the expected search results.
+2. I will continue work on this search feature. 
+3. The obstacles that impede my progress are having trouble using SQL to display the expected search results.
+
+**Renato:**
+
+1. I helped Arfhan with his tasks.
+2. I will implement the search methods that will be used in the future.
+3. None so far.
 
 
 ###Scrum 2 (4/13)
+
 
 **Renato:**
 
@@ -57,16 +64,16 @@
 
 **Chris:**
 
-1.	I have not accomplish much since the last scrum. I have however completed some extra reading from an Android development book to assist in the project.
-2.	I will start to complete my current assigned tasked.
-3.	The obstacles that are impeding my progress are not have enough time to devote fully to development of the project. Outside factors have lower the focus I have on the project but with other course exams over for now I will try to overcome this.
+1. I have not accomplish much since the last scrum. I have however completed some extra reading from an Android development book to assist in the project.
+2. I will start to complete my current assigned tasked.
+3. The obstacles that are impeding my progress are not have enough time to devote fully to development of the project. Outside factors have lower the focus I have on the project but with other course exams over for now I will try to overcome this.
 
 
 ###Scrum 1 (4/11)
 
 **Renato:**
 
-1. I read about FireBase.
+1.  I read about FireBase.
 2. I will study a bit more about database implementation.
 3. None so far
 
