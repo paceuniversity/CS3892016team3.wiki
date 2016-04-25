@@ -16,7 +16,7 @@
 * **US18 - Search for a place (7 hrs)** - Renato
   * Create layout - 2h
   * Implement search - 3h
-  * Modify Event List page - 2h
+  * Modify Business List page - 2h
 
 * **US19 - Search for an event (7 hrs)** - Chris
   * Create layout - 2h
@@ -27,7 +27,7 @@
 
 * **US20 - Security (8 hrs)** Chris and Renato
 
-* **US29 - See details of an event (5 hrs)** - Renato
+* **US28 - See details of an event (5 hrs)** - Renato
   * Create layout - 2h
   * Get details from event to show on screen - 3h
 
