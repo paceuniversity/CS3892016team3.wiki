@@ -15,7 +15,18 @@ _US21 - All Efforts of this sprint is to improve the UI/UX of the project._
 _US24 - Internationalization: Renato_
 
 ##Scrums
-* Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted.
+###Scrum Questions
+1. **What did I accomplish since the last Scrum?**
+2. **What will I do until the next Scrum?**
+3. **What obstacles are impeding my progress?**
+
+###Scrum 1 (4/25)
+
+**Renato:**
+
+1. Since last scrum I have updated Wiki and added new issues for Sprint 3.
+2. I will finish the search feature. 
+3. The obstacles that impede my progress are finding a way to do the search interface.
 
 ##Demo & Retrospectives (the demo has a video)
 
