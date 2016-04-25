@@ -94,7 +94,7 @@
 ##Demo & Retrospectives (the demo has a video)
 [Demo (video)](https://www.youtube.com/watch?v=yS52B3-ujgM&feature=youtu.be)
 ##Code
-* Link to the code. Be sure that all team members contribute to the code.
+[Download apk](https://drive.google.com/file/d/0B664OvlH3tLjenNhb094MVY0OTQ/view?usp=sharing)
 
 ##Testing
 * Link to bug reports organized by sprint
