@@ -27,7 +27,7 @@
 
 * **US20 - Security (8 hrs)** Chris and Renato
 
-* **US28 - See details of an event (5 hrs)** - Renato
+* **US27 - See details of an event (5 hrs)** - Renato
   * Create layout - 2h
   * Get details from event to show on screen - 3h
 
