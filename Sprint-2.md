@@ -6,8 +6,8 @@
   * Submit event information - 5h
 
 * **US16 - Edit an event (6 hrs)** - Arfhan
-  * Modify “Create a business” page - 1h
-  * Submit updated business information - 5h
+  * Modify “Create a event” page - 1h
+  * Submit updated event information - 5h
 
 * **US17 - Cancel an event (6 hrs)** - Arfhan
   * Create a confirmation dialog - 2h
@@ -16,12 +16,12 @@
 * **US18 - Search for a place (7 hrs)** - Renato
   * Create layout - 2h
   * Implement search - 3h
-  * Modify Business List page - 2h
+  * Modify Event List page - 2h
 
 * **US19 - Search for an event (7 hrs)** - Chris
   * Create layout - 2h
   * Implement search - 3h
-  * Modify Business List page - 2h
+  * Modify Event List page - 2h
 
 * **US29 - Database (8 hrs)** Chris and Renato
 
