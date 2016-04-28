@@ -52,6 +52,11 @@
 2. I will implement the search methods that will be used in the future.
 3. None so far.
 
+**Renato:**
+
+1. I spent most of my time working with Renato on my tasks.
+2. I will continue working on my part and most probably will work in group with Renato.
+3. Since i have projects from other classes also, sometimes it get hard to stay on track with this project.
 
 ###Scrum 2 (4/13)
 
@@ -68,14 +73,20 @@
 2. I will start to complete my current assigned tasked.
 3. The obstacles that are impeding my progress are not have enough time to devote fully to development of the project. Outside factors have lower the focus I have on the project but with other course exams over for now I will try to overcome this.
 
+**Arfhan:**
+
+1. Working on App Icon.
+2. i will keep working on logo until our next meeting.
+3. None so far.
 
 ###Scrum 1 (4/11)
 
 **Renato:**
 
-1.  I read about FireBase.
-2. I will study a bit more about database implementation.
+1. I did a little research about cloud databases.
+2. I will implement the tasks about search and details.
 3. None so far
+
 
 **Arfhan:**
 
