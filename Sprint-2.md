@@ -52,7 +52,7 @@
 2. I will implement the search methods that will be used in the future.
 3. None so far.
 
-**Renato:**
+**Arfhan:**
 
 1. I spent most of my time working with Renato on my tasks.
 2. I will continue working on my part and most probably will work in group with Renato.
@@ -76,7 +76,7 @@
 **Arfhan:**
 
 1. Working on App Icon.
-2. i will keep working on logo until our next meeting.
+2. I will keep working on logo until our next meeting.
 3. None so far.
 
 ###Scrum 1 (4/11)
