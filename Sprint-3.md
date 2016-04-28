@@ -28,6 +28,12 @@ _US24 - Internationalization: Renato_
 2. I will finish the search feature. 
 3. The obstacles that impede my progress are finding a way to do the search interface.
 
+**Arfhan:**
+
+1. Working on the presentation part.
+2. I will make sure with my team members if every task is complete and if there is anything needed to be done. 
+3. Time Management.
+
 ##Demo & Retrospectives (the demo has a video)
 
 ##Code
