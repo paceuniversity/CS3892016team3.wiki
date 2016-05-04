@@ -50,6 +50,7 @@ _US24 - Internationalization: Renato_
 
 ##Demo & Retrospectives 
 [Demo Video](https://www.youtube.com/watch?v=ju0pde_9_wM)
+[Presentation of Tamo Junto](https://docs.google.com/presentation/d/1vOyZ5jr9hutqOGtY11Y0rN2CPcfkMZs0d8bUNdkjsT4/edit?usp=sharing)
 ##Code
 [APK Download]( bit.ly/TamoJuntoApp)
 
