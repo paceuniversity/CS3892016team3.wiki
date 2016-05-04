@@ -45,7 +45,7 @@ _US24 - Internationalization: Renato_
 ##Demo & Retrospectives 
 
 ##Code
-* Link to the code. Be sure that all team members contribute to the code.
+[APK Download]( bit.ly/TamoJuntoApp)
 
 ##Testing
 * Link to bug reports organized by sprint
