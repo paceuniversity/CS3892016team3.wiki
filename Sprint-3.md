@@ -38,7 +38,9 @@ _US24 - Internationalization: Renato_
 
 1. I have reviewed reviewed design guidelines
 2. I will work on implementing the issues for the tasks assigned to me. 
-3. Time Management.
+3. The obstacles that impede my progress are still my unfamiliarity with android development and work conflicts from other courses. 
+
+###Scrum 2 (4/27)
 
 ##Demo & Retrospectives 
 
