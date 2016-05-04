@@ -34,7 +34,13 @@ _US24 - Internationalization: Renato_
 2. I will make sure with my team members if every task is complete and if there is anything needed to be done. 
 3. Time Management.
 
-##Demo & Retrospectives (the demo has a video)
+**Chris:**
+
+1. I have reviewed reviewed design guidelines
+2. I will work on implementing the issues for the tasks assigned to me. 
+3. Time Management.
+
+##Demo & Retrospectives 
 
 ##Code
 * Link to the code. Be sure that all team members contribute to the code.
