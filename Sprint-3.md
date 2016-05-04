@@ -42,8 +42,14 @@ _US24 - Internationalization: Renato_
 
 ###Scrum 2 (4/27)
 
-##Demo & Retrospectives 
+**Chris:**
 
+1. I have started work on UI work and a quick feature. 
+2. I will continue work on implementing the issues for the tasks assigned to me. 
+3. The obstacles that impede my progress are meeting the deadlines and being separated from my group, so meeting up are not easy to do.
+
+##Demo & Retrospectives 
+[Demo Video](https://www.youtube.com/watch?v=ju0pde_9_wM)
 ##Code
 [APK Download]( bit.ly/TamoJuntoApp)
 
