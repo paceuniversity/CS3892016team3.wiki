@@ -43,7 +43,8 @@ We need to have access to all the content in one click!
 
 
 ## Process description
-Reflection on the process used during the project (to be done at the end of the semester)
+[Process Reflection](https://drive.google.com/file/d/0B-d0_luBO1RsLVBGX1dtVDduY1U/view?usp=sharing)
+
 ## Communications
 * **[Slack](https://slack.com/)**: A real-time messaging for working teams.
 * **Face-to-face meetings**: During and after classes.
